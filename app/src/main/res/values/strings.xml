@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">Fix Samsung Internet Settings RenderThread crash on Android 17</string>
+</resources>
